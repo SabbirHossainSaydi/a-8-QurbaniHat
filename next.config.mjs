@@ -1,0 +1,17 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  /* config options here */
+  reactCompiler: true,
+  images: {
+    remotePatterns: [
+      {
+        hostname: "**",
+      },
+      // {
+      //   hostname: "images.pexels.com",
+      // },
+    ],
+  },
+};
+
+export default nextConfig;
